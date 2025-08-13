@@ -1,0 +1,23 @@
+<svg width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="paint0_linear" x1="2.94192" y1="4.89955" x2="37.7772" y2="39.7345" gradientUnits="userSpaceOnUse">
+            <stop offset="0.15937" stop-color="#3BEA62"/>
+            <stop offset="0.5404" stop-color="#3C99CC"/>
+            <stop offset="0.93739" stop-color="#6B57FF"/>
+        </linearGradient>
+    </defs>
+
+    <rect width="40" height="40" rx="8" fill="url(#paint0_linear)"/>
+
+    <path d="M16 20 l3 3 l6 -6" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <path d="M8 6l0.6 2h2l-1.6 1.2 0.6 2-1.6-1.1-1.6 1.1 0.6-2L5 8h2L8 6z" fill="#ffffff"/>
+    <path d="M6 14l0.5 1.5h1.5l-1.2 0.9 0.5 1.5-1.3-0.9-1.2 0.9 0.5-1.5-1.2-0.9h1.5L6 14z" fill="#ffffff"/>
+    <path d="M30 10l0.6 1.8h1.9l-1.5 1.1 0.6 1.8-1.6-1.1-1.6 1.1 0.6-1.8-1.5-1.1h1.9L30 10z" fill="#ffffff"/>
+    <path d="M25 7l0.4 1.2h1.2l-1 0.7 0.4 1.2-1-0.7-1 0.7 0.4-1.2-1-0.7h1.2L25 7z" fill="#ffffff"/>
+    <path d="M33 15l0.3 1h1l-0.8 0.5 0.3 1-0.8-0.5-0.8 0.5 0.3-1-0.8-0.5h1L33 15z" fill="#ffffff"/>
+    <path d="M12 25l0.3 1h1l-0.8 0.5 0.3 1-0.8-0.5-0.8 0.5 0.3-1-0.8-0.5h1L12 25z" fill="#ffffff"/>
+    <path d="M28 28l0.3 1h1l-0.8 0.5 0.3 1-0.8-0.5-0.8 0.5 0.3-1-0.8-0.5h1L28 28z" fill="#ffffff"/>
+
+    <text x="20" y="37" font-size="5" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif">Commit Genie</text>
+</svg>

@@ -1,0 +1,50 @@
+<idea-plugin>
+    <id>io.alison.commit-genie</id>
+
+    <name>Commit Genie</name>
+
+    <vendor email="alison.for.plugin@gmail.com"
+            url="https://github.com/alison-plugin/commit-genie">
+        Alison Jung
+    </vendor>
+
+    <description><![CDATA[
+    <p><b>Commit Genie</b> is a smart helper that assists developers in writing standardized Git commit messages by suggesting conventional commit types.</p>
+    <ul>
+      <li>Adds a "Select Commit Type" action to the commit dialog</li>
+      <li>Provides a list of conventional commit types (feat, fix, docs, etc.)</li>
+      <li>Automatically prefills your commit message with the selected type</li>
+      <li>Optional: Uses AI to suggest commit type based on diff</li>
+    </ul>
+    <em>Makes it easy to follow the Conventional Commits specification</em>
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>Git4Idea</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <checkinHandlerFactory implementation="io.alison.commitgenie.handler.ConventionalCommitCheckinHandlerFactory"/>
+        <applicationConfigurable
+                parentId="tools"
+                instance="io.alison.commitgenie.settings.CommitGenieConfigurable"
+                id="io.alison.commitgenie.settings.CommitGenieConfigurable"
+                displayName="Commit Genie"/>
+    </extensions>
+
+    <actions>
+        <!-- Actions are now programmatically added to commit dialog context menu via ConventionalCommitCheckinHandler -->
+        <action id="io.alison.commitgenie.action.SelectCommitTypeAction"
+                class="io.alison.commitgenie.action.SelectCommitTypeAction"
+                text="Select Commit Type"
+                description="Select a conventional commit type to prefill your commit message">
+            <keyboard-shortcut keymap="$default" first-keystroke="alt C"/>
+        </action>
+
+        <action id="io.alison.commitgenie.action.SuggestCommitTypeAction"
+                class="io.alison.commitgenie.action.SuggestCommitTypeAction"
+                text="🔮 Suggest Commit Type (AI)"
+                description="Use AI to analyze staged changes and suggest the most appropriate conventional commit type">
+            <keyboard-shortcut keymap="$default" first-keystroke="alt shift C"/>
+        </action>
+    </actions>
+</idea-plugin>
